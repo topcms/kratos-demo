@@ -1,0 +1,31 @@
+---
+description: 所有方案文档统一放到 workspace 根目录的 docs/ 下
+alwaysApply: true
+---
+
+# 文档存放规范
+
+所有设计方案、最佳实践、架构说明等文档，必须写到以下目录：
+
+```
+d:\jcwork\kratos-demo\docs\
+```
+
+## 规则
+
+- 新建文档时，路径为 `d:\jcwork\kratos-demo\docs\<文件名>.md`
+- 文件名使用小写 kebab-case，例如 `gorm-gen-best-practice.md`
+- 禁止将方案文档散放在各子项目（`kratos-template/`、`kratos-infra/` 等）内部
+- 已有文档列表参考 `d:\jcwork\kratos-demo\docs\` 目录，避免重复
+
+## 示例
+
+```
+# 正确
+d:\jcwork\kratos-demo\docs\redis-cache-strategy.md
+d:\jcwork\kratos-demo\docs\grpc-auth-design.md
+
+# 错误
+d:\jcwork\kratos-demo\kratos-template\docs\redis-cache-strategy.md
+d:\jcwork\kratos-demo\kratos-infra\README-cache.md
+```

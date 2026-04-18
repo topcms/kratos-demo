@@ -1,0 +1,15 @@
+[submodule "template-proto"]
+	path = template-proto
+	url = git@github.com:topcms/template-proto.git
+[submodule "kratos-template"]
+	path = kratos-template
+	url = git@github.com:topcms/kratos-template.git
+[submodule "kratos-infra"]
+	path = kratos-infra
+	url = git@github.com:topcms/kratos-infra.git
+[submodule "kratos-gateway"]
+	path = kratos-gateway
+	url = git@github.com:topcms/kratos-gateway.git
+[submodule "docs"]
+	path = docs
+	url = git@github.com:topcms/docs.git
